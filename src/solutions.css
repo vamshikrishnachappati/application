@@ -1,0 +1,309 @@
+/* =========================================================
+   SOLUTIONS PAGE — CYBER GLASSMORPHISM EDITION
+   ========================================================= */
+
+@keyframes solFadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(26px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes solTitleGradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.solutions-page {
+  position: relative;
+  background: transparent;
+  color: #f8fafc;
+  font-family:
+    "Inter",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+  padding-bottom: 96px;
+}
+
+/* =========================================================
+   SOLUTIONS HERO
+   ========================================================= */
+.sol-hero {
+  position: relative;
+  max-width: 940px;
+  margin: 0 auto;
+  padding: 88px 48px 72px;
+  text-align: center;
+  animation: solFadeUp 0.85s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.sol-hero::before {
+  content: "";
+  position: absolute;
+  top: 15%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(640px, 90vw);
+  height: 280px;
+  background: radial-gradient(
+    circle,
+    rgba(37, 99, 235, 0.24) 0%,
+    rgba(0, 240, 255, 0.09) 48%,
+    transparent 74%
+  );
+  filter: blur(48px);
+  z-index: -1;
+  pointer-events: none;
+}
+
+.sol-tag {
+  display: inline-block;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: #00f0ff;
+  margin-bottom: 18px;
+  padding: 6px 16px;
+  border-radius: 999px;
+  background: rgba(0, 240, 255, 0.08);
+  border: 1px solid rgba(0, 240, 255, 0.28);
+  box-shadow: 0 0 22px rgba(0, 240, 255, 0.16);
+}
+
+.sol-hero h1 {
+  margin: 0 0 22px;
+  font-size: clamp(32px, 4.8vw, 56px);
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  line-height: 1.14;
+  background: linear-gradient(135deg, #ffffff 25%, #bae6fd 65%, #00f0ff 100%);
+  background-size: 200% auto;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  animation: solTitleGradient 7s ease infinite;
+}
+
+.sol-lead {
+  margin: 0 auto 36px;
+  max-width: 720px;
+  font-size: 16px;
+  line-height: 1.75;
+  color: #94a3b8;
+}
+
+.sol-cta-btn {
+  position: relative;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: linear-gradient(135deg, #ffffff 0%, #e0f2fe 100%);
+  color: #03050c;
+  text-decoration: none;
+  font-size: 14.5px;
+  font-weight: 700;
+  padding: 14px 32px;
+  border-radius: 999px;
+  box-shadow: 0 0 30px rgba(0, 240, 255, 0.3);
+  transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.sol-cta-btn::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.8),
+    transparent
+  );
+  transform: skewX(-25deg);
+  transition: left 0.6s ease;
+}
+
+.sol-cta-btn:hover::after {
+  left: 140%;
+}
+
+.sol-cta-btn:hover {
+  transform: translateY(-3px) scale(1.03);
+  box-shadow: 0 10px 36px rgba(0, 240, 255, 0.55);
+}
+
+/* =========================================================
+   ABILITIES SECTION & CARDS
+   ========================================================= */
+.sol-abilities {
+  max-width: 1320px;
+  margin: 28px auto 0;
+  padding: 0 48px;
+}
+
+.sol-abilities-head {
+  max-width: 780px;
+  margin-bottom: 52px;
+}
+
+.sol-abilities-head h2 {
+  margin: 0 0 14px;
+  font-size: clamp(26px, 3.5vw, 42px);
+  font-weight: 800;
+  line-height: 1.18;
+  background: linear-gradient(135deg, #ffffff 35%, #93c5fd 100%);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.sol-abilities-head p {
+  margin: 0;
+  font-size: 15.5px;
+  line-height: 1.72;
+  color: #94a3b8;
+}
+
+.sol-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 26px;
+}
+
+.sol-card {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: rgba(12, 18, 36, 0.7);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  border-radius: 20px;
+  padding: 32px;
+  transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.sol-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #00f0ff,
+    #3b82f6,
+    transparent
+  );
+  opacity: 0;
+  transition: opacity 0.35s ease;
+}
+
+.sol-card:hover {
+  transform: translateY(-7px);
+  border-color: rgba(0, 240, 255, 0.48);
+  background: rgba(18, 28, 54, 0.92);
+  box-shadow:
+    0 22px 48px rgba(0, 0, 0, 0.6),
+    0 0 26px rgba(0, 240, 255, 0.14);
+}
+
+.sol-card:hover::before {
+  opacity: 1;
+}
+
+.sol-diamond {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  color: #00f0ff;
+  background: rgba(0, 240, 255, 0.1);
+  border: 1px solid rgba(0, 240, 255, 0.28);
+  padding: 4px 11px;
+  border-radius: 6px;
+  margin-bottom: 16px;
+  width: fit-content;
+}
+
+.sol-card h3 {
+  margin: 0 0 12px;
+  font-size: 21.5px;
+  font-weight: 700;
+  color: #ffffff;
+  transition: color 0.25s ease;
+}
+
+.sol-card:hover h3 {
+  color: #7dd3fc;
+}
+
+.sol-card-desc {
+  margin: 0 0 22px;
+  font-size: 14.5px;
+  line-height: 1.68;
+  color: #94a3b8;
+}
+
+.sol-card-punch {
+  margin: 0;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #bae6fd;
+  transition: color 0.25s ease;
+}
+
+.sol-card:hover .sol-card-punch {
+  color: #00f0ff;
+}
+
+/* =========================================================
+   RESPONSIVE BREAKPOINTS
+   ========================================================= */
+@media (max-width: 960px) {
+  .sol-cards-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .sol-hero,
+  .sol-abilities {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .sol-hero {
+    padding-top: 60px;
+    padding-bottom: 52px;
+  }
+
+  .sol-cards-grid {
+    grid-template-columns: 1fr;
+  }
+}
