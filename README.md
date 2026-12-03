@@ -33,3 +33,7 @@ src/
 ├── contacts.jsx     # Contact form component
 └── contacts.css     # Contact page styling
 ```
+
+IF U WANT PREVIEW HERE IS THE PICTURE -----> ## 📸 Preview
+
+![Website Preview](src/assets/Screenshot%202026-12-03%20171131.png.)
