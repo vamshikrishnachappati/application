@@ -35,5 +35,4 @@ src/
 ```
 
 IF U WANT PREVIEW HERE IS THE PICTURE -----> ## 📸 Preview
-
-![Website Preview](src/assets/Screenshot%202026-12-03%20171131.png.)
+(src/assets/Screenshot%202026-12-03%20171131.png.)
