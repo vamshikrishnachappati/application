@@ -1,16 +1,35 @@
-# React + Vite
+# Modern Responsive Web Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive web application built from scratch using **React, JavaScript (ES6+), HTML5, and CSS3**. Designed with a sleek dark glassmorphism theme, smooth animations, and seamless multi-page navigation.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Key Features
 
-## React Compiler
+- **Multi-Page Routing & Navigation:** Smooth section scrolling and client-side routing (`react-router-dom`) across Home, Solutions, and Contact views with a persistent Navbar and Footer.
+- **Modern Glassmorphism UI:** Custom dark theme featuring frosted glass cards, neon accent highlights, gradient typography, and interactive hover animations.
+- **Structured Content Sections:** Clean, modular layout presenting core features, a two-phase program roadmap, articles/insights, and a call-to-action section.
+- **Interactive Contact Page:** Dedicated contact view with a clean, responsive inquiry form.
+- **Fully Responsive Design:** Optimized for desktop, tablet, and mobile screens.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Frontend:** React, JavaScript (ES6+), HTML5, CSS3
+- **Routing:** React Router (`react-router-dom`)
+- **Styling:** Pure custom CSS with keyframe animations, CSS Grid, and Flexbox
+
+---
+
+## 📁 Project Structure
+
+```text
+src/
+├── App.jsx          # Main layout, routing, and core page components
+├── App.css          # Global styles, theme variables, animations, and responsive rules
+├── solutions.jsx    # Solutions view component
+├── solutions.css    # Solutions page styling
+├── contacts.jsx     # Contact form component
+└── contacts.css     # Contact page styling
+```
